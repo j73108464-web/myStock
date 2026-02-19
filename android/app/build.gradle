@@ -87,9 +87,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace 'ycom.iranstock.appcom.iranstock.app'
+    namespace 'com.iranstock.iranstockApp'
     defaultConfig {
-        applicationId 'ycom.iranstock.appcom.iranstock.app'
+        applicationId 'com.iranstock.iranstockApp'
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
